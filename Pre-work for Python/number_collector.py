@@ -24,7 +24,6 @@ numbers_sum = Number_1 + Number_2 + Number_3
 numbers_avg = numbers_sum / 3
 
 
-
 print(f"\nYour numbers are: {numbers}")
 print(f"Sum: {numbers_sum}")
 print(f"Average: {numbers_avg:.2f}")
