@@ -15,12 +15,8 @@ print("=" * 40)
 # creating formatted inventory list
 def display_inventory():
     """Printed inventory in formatted table"""
-    for (
-        name,
-        detail,
-    ) in (
-        inventory.items()
-    ):  # use's mulitiple variables in inventory.items to return a set list from the dictonary
+    # use's mulitiple variables in inventory.items to return a set list from the dictonary
+    for name, detail in inventory.items():
         print(f"\n{name} | ${detail['price']:.2f} | {detail['quantity']}")
 
 
