@@ -29,3 +29,43 @@ print(f"Food ({days_stayed} days @ ${food_budget:.2f}): ${food_cost:.2f}")
 # Grand total of trip
 print("-" * 40)
 print(f"Estimated Total: ${grand_total:.2f}")
+
+
+
+
+inventory = {
+    "laptop": {"price": 999.99, "quantity": 15},
+    "mouse": {"price": 29.99, "quantity": 50},
+    "wifi adapter": {"price": 39.99, "quantity": 40},
+    "lap desk": {"price": 59.99, "quantity": 20},
+}
+
+
+def display_inventory():
+    """print all inventory formatted"""
+    print("\n" + "=" * 40)
+    print("         Inventory")
+    print("=" * 40)
+
+    if not inventory:
+        print("Not in inventory.")
+        return
+
+    # total value starting at 0
+
+
+total_value = 0
+#
+for key, info in inventory.items():
+    print(f"\n {key}")
+    print(f"    Price: ${info['price']:}")
+    print(f"    Quantity: {info['quantity']}")
+
+# value of all items using price * quantity added to our running total
+total_value = info["price"] * info["quantity"]
+total_value = total_value + info["price"] * info["quantity"]
+
+print(f"\nTotal value: ${total_value:.2f}")
+print("=" * 40)
+
+display_inventory()
